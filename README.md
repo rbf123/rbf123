@@ -9,7 +9,7 @@ I’ve worked in software development, IT, and analytics. At the U.S. Patent and
 ## Selected projects
 
 - **[Stellaris Interface — Cyberpunk Pink](https://github.com/rbf123/stellaris-interface)** · I built and tested a pink and purple game interface prototype using Python image processing. My next experiment is to see whether the same workflow can generate a second theme by changing the palette alone. The repo includes source code and in-game screenshots.
-- **[Thx Social](https://github.com/rbf123/djangosocial)** · A full-stack Django app built around a gratitude board. People can create profiles, share posts and photos, and respond with likes and comments.
+- **[Thx Social](https://github.com/rbf123/djangosocial)** · A full-stack Django app built around a gratitude board. People can create profiles, share posts and photos, and respond with likes and comments.Source repository currently private.
 - **[Little Lunch Buddy](https://github.com/rbf123/RFrench_AdvocacyProject)** · An advocacy site I built with HTML, CSS, and JavaScript to help people find ways to volunteer or donate.
 - **[Tableau Stocks Dashboard](https://public.tableau.com/app/profile/romina.french/viz/StocksDashboardv1_0/Dashboard1)** · An interactive dashboard for exploring stock data.
 
